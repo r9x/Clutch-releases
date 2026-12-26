@@ -19,12 +19,12 @@
 ---
 
 <p align="center">
-  <img src="assets/editor.png" width="100%" alt="Clutch's editor: every app has its own sound line, and Discord is silenced for a few seconds">
+  <img src="assets/editor.png" width="100%" alt="Clutch's editor: every app has its own sound line, and Discord is silenced for a few seconds, and one part plays in slow motion">
 </p>
 
 ## Download
 
-1. Download **[Clutch.exe](https://github.com/r9x/Clutch-releases/releases/latest/download/Clutch.exe)** (2 MB) and run it. It copies itself into its own folder and adds shortcuts to your Desktop and Start menu. You can delete the download afterwards.
+1. Download **[Clutch.exe](https://github.com/r9x/Clutch-releases/releases/latest/download/Clutch.exe)** (3.5 MB) and run it. It copies itself into its own folder and adds shortcuts to your Desktop and Start menu. You can delete the download afterwards.
 2. Play. When something good happens, press **F10**. **F9** takes a picture.
 3. Your clips are in the Gallery, and in the **Clutch** folder of your Videos.
 
@@ -42,12 +42,18 @@ Windows may show "Windows protected your PC" the first time, because the app is 
 ### Keys and voice
 - A key for each screen or for all of them, for clips and for pictures. Side buttons of the mouse work too.
 - **Voice words**: teach Clutch your own words in any language, and it saves a clip, takes a picture or opens the Gallery when you say them.
+- One sound tells you a clip is saved, another one a picture.
 
 ### Editor
 - **Every app has its own sound line.** Silence Discord, your music or your mic for exactly the seconds you choose, or change its volume.
 - Cut the start and the end, take out a piece in the middle, and crop.
-- Pictures can be cropped too.
+- **Slow motion or faster**, from 0.25x to 4x, for the whole clip or one part of it. Voices keep their pitch.
+- **Pictures**: draw, write, blur and crop, or copy the text out of any part of a picture.
 - Save as a new file or over the old one.
+
+<p align="center">
+  <img src="assets/picture.png" width="100%" alt="Drawing and writing on a picture">
+</p>
 
 ### Gallery
 - All your clips and pictures in one place, with search, favourites and rename.

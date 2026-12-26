@@ -5,6 +5,10 @@ Where a library offers a choice of licences, Clutch uses it under the one shown.
 
 ---
 
+- **speech_embedding** by Google, in the form shared by openWakeWord 0.5.1 (Apache-2.0) https://github.com/dscripka/openWakeWord
+  The network that compares spoken words. Its numbers are stored in another format; nothing else was changed.
+- **LibriSpeech** dev-clean-2 by Vassil Panayotov and others (CC BY 4.0) https://www.openslr.org/31/ https://creativecommons.org/licenses/by/4.0/
+  Measurements of ordinary talk made from these recordings. No recording is included.
 - **ab_glyph** 0.2.33 (Apache-2.0) https://github.com/alexheretic/ab-glyph
 - **ab_glyph_rasterizer** 0.1.10 (Apache-2.0) https://github.com/alexheretic/ab-glyph
 - **owned_ttf_parser** 0.25.3 (Apache-2.0) https://github.com/alexheretic/owned-ttf-parser
