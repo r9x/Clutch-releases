@@ -9,10 +9,75 @@ Where a library offers a choice of licences, Clutch uses it under the one shown.
   The network that compares spoken words. Its numbers are stored in another format; nothing else was changed.
 - **LibriSpeech** dev-clean-2 by Vassil Panayotov and others (CC BY 4.0) https://www.openslr.org/31/ https://creativecommons.org/licenses/by/4.0/
   Measurements of ordinary talk made from these recordings. No recording is included.
+- **DeepFilterNet3** by Hendrik Schroeter and others (Apache-2.0) https://github.com/Rikorose/DeepFilterNet
+  The network that takes noise out of the microphone.
+- **Whisper large-v3-turbo** by OpenAI (MIT), in the form shared by whisper.cpp https://huggingface.co/ggerganov/whisper.cpp
+  Writes captions. Not part of Clutch: it is downloaded when captions are used for the first time.
+- **Cohere Transcribe Arabic** by Cohere (Apache-2.0), in the form shared by CrispASR https://huggingface.co/cstr/cohere-transcribe-arabic-07-2026-GGUF
+  Writes Arabic captions. Not part of Clutch: it is downloaded when it is switched on.
+- **CrispASR** 0.8.55 (MIT), with whisper.cpp and ggml https://github.com/CrispStrobe/CrispASR
+  Runs the two models above. Downloaded with them; its own notices are in the same folder.
 - **ab_glyph** 0.2.33 (Apache-2.0) https://github.com/alexheretic/ab-glyph
 - **ab_glyph_rasterizer** 0.1.10 (Apache-2.0) https://github.com/alexheretic/ab-glyph
+- **anyhow** 1.0.105 (Apache-2.0) https://github.com/dtolnay/anyhow
+- **bit-set** 0.5.3 (Apache-2.0) https://github.com/contain-rs/bit-set
+- **bit-vec** 0.6.3 (Apache-2.0) https://github.com/contain-rs/bit-vec
+- **const-random** 0.1.20 (Apache-2.0) https://github.com/tkaitchuck/constrandom
+- **crossbeam-channel** 0.5.17 (Apache-2.0) https://github.com/crossbeam-rs/crossbeam
+- **crossbeam-utils** 0.8.23 (Apache-2.0) https://github.com/crossbeam-rs/crossbeam
+- **deep_filter** 0.5.7-pre (Apache-2.0) https://github.com/Rikorose/DeepFilterNet
+- **dlv-list** 0.5.2 (Apache-2.0) https://github.com/sgodwincs/dlv-list-rs
+- **downcast-rs** 1.2.1 (Apache-2.0) https://github.com/marcianx/downcast-rs
+- **dyn-clone** 1.0.20 (Apache-2.0) https://github.com/dtolnay/dyn-clone
+- **either** 1.19.0 (Apache-2.0) https://github.com/rayon-rs/either
+- **filetime** 0.2.30 (Apache-2.0) https://github.com/alexcrichton/filetime
+- **getrandom** 0.2.17 (Apache-2.0) https://github.com/rust-random/getrandom
+- **gif** 0.13.3 (Apache-2.0) https://github.com/image-rs/image-gif
+- **half** 2.4.1 (Apache-2.0) https://github.com/starkat99/half-rs
+- **hashbrown** 0.14.5 (Apache-2.0) https://github.com/rust-lang/hashbrown
+- **itertools** 0.12.1 (Apache-2.0) https://github.com/rust-itertools/itertools
+- **lazy_static** 1.5.1 (Apache-2.0) https://github.com/rust-lang-nursery/lazy-static.rs
+- **libm** 0.2.11 (Apache-2.0) https://github.com/rust-lang/libm
+- **log** 0.4.35 (Apache-2.0) https://github.com/rust-lang/log
+- **maplit** 1.0.2 (Apache-2.0) https://github.com/bluss/maplit
+- **matrixmultiply** 0.3.11 (Apache-2.0) https://github.com/bluss/matrixmultiply/
+- **memmap2** 0.9.12 (Apache-2.0) https://github.com/RazrFalcon/memmap2-rs
+- **minimal-lexical** 0.2.1 (Apache-2.0) https://github.com/Alexhuszagh/minimal-lexical
+- **ndarray** 0.15.6 (Apache-2.0) https://github.com/rust-ndarray/ndarray
+- **num-complex** 0.4.6 (Apache-2.0) https://github.com/rust-num/num-complex
+- **num-integer** 0.1.47 (Apache-2.0) https://github.com/rust-num/num-integer
+- **num-traits** 0.2.19 (Apache-2.0) https://github.com/rust-num/num-traits
 - **owned_ttf_parser** 0.25.3 (Apache-2.0) https://github.com/alexheretic/owned-ttf-parser
-
+- **ppv-lite86** 0.2.21 (Apache-2.0) https://github.com/cryptocorrosion/cryptocorrosion
+- **primal-check** 0.3.4 (Apache-2.0) https://github.com/huonw/primal
+- **prost** 0.11.9 (Apache-2.0) https://github.com/tokio-rs/prost
+- **rand** 0.8.8 (Apache-2.0) https://github.com/rust-random/rand
+- **rand_chacha** 0.3.1 (Apache-2.0) https://github.com/rust-random/rand
+- **rand_core** 0.6.4 (Apache-2.0) https://github.com/rust-random/rand
+- **rand_distr** 0.4.3 (Apache-2.0) https://github.com/rust-random/rand
+- **rawpointer** 0.2.1 (Apache-2.0) https://github.com/bluss/rawpointer/
+- **regex** 1.13.2 (Apache-2.0) https://github.com/rust-lang/regex
+- **regex-automata** 0.4.19 (Apache-2.0) https://github.com/rust-lang/regex
+- **regex-syntax** 0.8.12 (Apache-2.0) https://github.com/rust-lang/regex
+- **rustfft** 6.4.1 (Apache-2.0) https://github.com/ejmahler/RustFFT
+- **serde** 1.0.230 (Apache-2.0) https://github.com/serde-rs/serde
+- **serde_core** 1.0.230 (Apache-2.0) https://github.com/serde-rs/serde
+- **strength_reduce** 0.2.4 (Apache-2.0) http://github.com/ejmahler/strength_reduce
+- **string-interner** 0.15.0 (Apache-2.0) https://github.com/robbepop/string-interner
+- **tar** 0.4.47 (Apache-2.0) https://github.com/composefs/tar-rs
+- **thiserror** 1.0.69 (Apache-2.0) https://github.com/dtolnay/thiserror
+- **tract-core** 0.21.4 (Apache-2.0) https://github.com/snipsco/tract
+- **tract-data** 0.21.4 (Apache-2.0) https://github.com/snipsco/tract
+- **tract-hir** 0.21.4 (Apache-2.0) https://github.com/snipsco/tract
+- **tract-linalg** 0.21.4 (Apache-2.0) https://github.com/snipsco/tract
+- **tract-nnef** 0.21.4 (Apache-2.0) https://github.com/snipsco/tract
+- **tract-onnx** 0.21.4 (Apache-2.0) https://github.com/snipsco/tract
+- **tract-onnx-opl** 0.21.4 (Apache-2.0) https://github.com/snipsco/tract
+- **tract-pulse** 0.21.4 (Apache-2.0) https://github.com/snipsco/tract
+- **tract-pulse-opl** 0.21.4 (Apache-2.0) https://github.com/snipsco/tract
+- **transpose** 0.2.3 (Apache-2.0) https://github.com/ejmahler/transpose
+- **weezl** 0.1.12 (Apache-2.0) https://github.com/image-rs/weezl
+- **windows-sys** 0.61.2 (Apache-2.0) https://github.com/microsoft/windows-rs
 ```text
 Apache License
                            Version 2.0, January 2004
@@ -815,4 +880,281 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
 IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
+```
+
+- **aho-corasick** 1.1.5 (MIT) https://github.com/BurntSushi/aho-corasick
+- **byteorder** 1.5.1 (MIT) https://github.com/BurntSushi/byteorder
+- **memchr** 2.8.4 (MIT) https://github.com/BurntSushi/memchr
+- **walkdir** 2.5.1 (MIT) https://github.com/BurntSushi/walkdir
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2015 Andrew Gallant
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+- **bytes** 1.12.2 (MIT) https://github.com/tokio-rs/bytes
+
+```text
+Copyright (c) 2018 Carl Lerche
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+```
+
+- **color_quant** 1.1.0 (MIT) https://github.com/image-rs/color_quant.git
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2016 PistonDevelopers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+- **nom** 7.1.3 (MIT) https://github.com/Geal/nom
+
+```text
+Copyright (c) 2014-2019 Geoffroy Couprie
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+- **ordered-multimap** 0.7.3 (MIT) https://github.com/sgodwincs/ordered-multimap-rs
+
+```text
+MIT License
+
+Copyright (c) 2018 sgodwincs
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+- **realfft** 3.5.1 (MIT) https://github.com/HEnquist/realfft
+
+```text
+MIT License
+
+Copyright (c) 2020 Henrik Enquist and RealFFT contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+- **rubato** 0.14.1 (MIT) https://github.com/HEnquist/rubato
+
+```text
+Copyright (c) 2020 Henrik Enquist
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+- **rust-ini** 0.21.3 (MIT) https://github.com/zonyitoo/rust-ini
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2014 Y. T. CHUNG
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
+- **same-file** 1.0.6 (MIT) https://github.com/BurntSushi/same-file
+- **winapi-util** 0.1.11 (MIT) https://github.com/BurntSushi/winapi-util
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2017 Andrew Gallant
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+- **scan_fmt** 0.2.6 (MIT) https://github.com/wlentz/scan_fmt
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2015 wlentz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+- **zlib-rs** 0.6.10 (Zlib) https://github.com/trifectatechfoundation/zlib-rs
+
+```text
+(C) 2024 Trifecta Tech Foundation 
+
+This software is provided 'as-is', without any express or implied
+warranty. In no event will the authors be held liable for any damages
+arising from the use of this software.
+
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the following restrictions:
+
+1. The origin of this software must not be misrepresented; you must not
+   claim that you wrote the original software. If you use this software
+   in a product, an acknowledgment in the product documentation would be
+   appreciated but is not required.
+
+2. Altered source versions must be plainly marked as such, and must not be
+   misrepresented as being the original software.
+
+3. This notice may not be removed or altered from any source distribution.
 ```

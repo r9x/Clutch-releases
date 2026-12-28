@@ -19,12 +19,12 @@
 ---
 
 <p align="center">
-  <img src="assets/editor.png" width="100%" alt="Clutch's editor: every app has its own sound line, and Discord is silenced for a few seconds, and one part plays in slow motion">
+  <img src="assets/editor.png" width="100%" alt="Clutch's editor: automatic captions on the picture, and every app has its own sound line">
 </p>
 
 ## Download
 
-1. Download **[Clutch.exe](https://github.com/r9x/Clutch-releases/releases/latest/download/Clutch.exe)** (3.5 MB) and run it. It copies itself into its own folder and adds shortcuts to your Desktop and Start menu. You can delete the download afterwards.
+1. Download **[Clutch.exe](https://github.com/r9x/Clutch-releases/releases/latest/download/Clutch.exe)** (25 MB) and run it. It copies itself into its own folder and adds shortcuts to your Desktop and Start menu. You can delete the download afterwards.
 2. Play. When something good happens, press **F10**. **F9** takes a picture.
 3. Your clips are in the Gallery, and in the **Clutch** folder of your Videos.
 
@@ -35,9 +35,13 @@ Windows may show "Windows protected your PC" the first time, because the app is 
 ## Features
 
 ### Recording
-- Saves the last **5 seconds to 10 minutes**, up to 1440p or the full size of your screen, at up to **240 fps**.
+- Saves the last **5 seconds to 10 minutes**, or up to **20 minutes** when they are kept on the disk instead of memory, up to 1440p or the full size of your screen, at up to **240 fps**.
 - **Every screen has its own settings**: length, size, frames and quality. Record one screen or all of them.
-- Uses the video encoder of your graphics card, so your game keeps its frames.
+- **Normal recording** too: start it, and it records until you stop it.
+- Uses the video encoder of your graphics card, so your game keeps its frames. H.264, or HEVC and AV1 when your card has them.
+- HDR when your screen shows it, and your camera in a corner of the clip.
+- **Takes out noise**: keyboard, mouse and fans disappear from your voice.
+- Tells you how big a clip will be with your settings.
 
 ### Keys and voice
 - A key for each screen or for all of them, for clips and for pictures. Side buttons of the mouse work too.
@@ -47,6 +51,10 @@ Windows may show "Windows protected your PC" the first time, because the app is 
 ### Editor
 - **Every app has its own sound line.** Silence Discord, your music or your mic for exactly the seconds you choose, or change its volume.
 - Cut the start and the end, take out a piece in the middle, and crop.
+- **Automatic captions**, in Arabic too, with a colour for everybody who talks. They are written on your PC. The first time, Clutch downloads what it needs for them (about 600 MB, and 2.4 GB more for the better Arabic).
+- **Text, stickers, effects, transitions**, and a zoom that follows your mouse.
+- **Tall 9:16** for TikTok, Shorts and Reels, with a blurred background.
+- **Save as GIF**.
 - **Slow motion or faster**, from 0.25x to 4x, for the whole clip or one part of it. Voices keep their pitch.
 - **Pictures**: draw, write, blur and crop, or copy the text out of any part of a picture.
 - Save as a new file or over the old one.
@@ -57,9 +65,20 @@ Windows may show "Windows protected your PC" the first time, because the app is 
 
 ### Gallery
 - All your clips and pictures in one place, with search, favourites and rename.
+- Drag a clip straight into Discord.
+
+### Look
+- **20 themes**, dark and light, with your choice of corners, cards and background.
+- English and Arabic.
 
 <p align="center">
   <img src="assets/gallery.png" width="100%" alt="Clutch's Gallery">
+</p>
+<p align="center">
+  <img src="assets/themes.png" width="100%" alt="Clutch's themes">
+</p>
+<p align="center">
+  <img src="assets/arabic.png" width="100%" alt="Clutch in Arabic with a light theme">
 </p>
 <p align="center">
   <img src="assets/recording.png" width="100%" alt="Every screen has its own recording settings">
@@ -71,11 +90,11 @@ Windows may show "Windows protected your PC" the first time, because the app is 
 ## System requirements
 
 - Windows 11, or Windows 10 (version 2004 or newer), 64-bit
-- A graphics card with an H.264 encoder (NVIDIA, AMD or Intel)
+- A graphics card with an H.264 encoder (NVIDIA, AMD or Intel). Automatic captions need a driver with Vulkan
 
 ## Privacy
 
-Your screen, your sound and your voice words stay on your PC and are never uploaded. Clutch only goes online to check for updates here. An update is installed only when its SHA-256 fingerprint matches the one published with the release.
+Your screen, your sound and your voice words stay on your PC and are never uploaded. Clutch goes online to check for updates here, and to download the captions files (from here and from Hugging Face) if you ask for them. An update is installed only when its SHA-256 fingerprint matches the one published with the release.
 
 ## Credits
 
