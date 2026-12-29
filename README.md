@@ -48,16 +48,29 @@ Windows may show "Windows protected your PC" the first time, because the app is 
 - **Voice words**: teach Clutch your own words in any language, and it saves a clip, takes a picture or opens the Gallery when you say them.
 - One sound tells you a clip is saved, another one a picture.
 
+### In-game menu
+- **Alt + Z** opens a menu over your game: save a clip, start recording, take a picture, open your newest clips, or switch your microphone, noise removal and camera.
+- Switch it on in **Settings > In-game menu**. While it is on, the key opens Clutch instead of the NVIDIA overlay. You can choose another key.
+
+<p align="center">
+  <img src="assets/menu.png" width="100%" alt="Clutch's menu over a game">
+</p>
+
 ### Editor
 - **Every app has its own sound line.** Silence Discord, your music or your mic for exactly the seconds you choose, or change its volume.
 - Cut the start and the end, take out a piece in the middle, and crop.
 - **Automatic captions**, in Arabic too, with a colour for everybody who talks. They are written on your PC. The first time, Clutch downloads what it needs for them (about 600 MB, and 2.4 GB more for the better Arabic).
-- **Text, stickers, effects, transitions**, and a zoom that follows your mouse.
+- **49 filters** with a preview of your own clip: cinema, night vision, comic, sketch, old TV, snow and more.
+- **Text, stickers, transitions**, and a zoom that follows your mouse.
 - **Tall 9:16** for TikTok, Shorts and Reels, with a blurred background.
 - **Save as GIF**.
 - **Slow motion or faster**, from 0.25x to 4x, for the whole clip or one part of it. Voices keep their pitch.
 - **Pictures**: draw, write, blur and crop, or copy the text out of any part of a picture.
 - Save as a new file or over the old one.
+
+<p align="center">
+  <img src="assets/filters.png" width="100%" alt="Choosing a filter for a clip">
+</p>
 
 <p align="center">
   <img src="assets/picture.png" width="100%" alt="Drawing and writing on a picture">
